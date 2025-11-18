@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <title>Gerador de CPF</title>
+  </head>
+  <body class="h-screen flex flex-col justify-around bg-sky-50">
+    <main class="flex flex-col p-5 gap-3 items-center justify-center sm:flex-row">
+      <div class="p-4 bg-white shadow w-100 rounded-lg flex flex-col gap-10 max-w-80 sm:max-w-full">
+        <div class="p-6 bg-sky-100 shadow rounded-lg flex flex-col gap-4">
+          <h2 class="font-semibold text-2xl text-sky-950">Gerador de CPF</h2>
+
+          <div id="generatedCPFField" class="bg-white p-3 rounded-md ring-sky-200 ring-1">
+
+            <p id="generatedCPF" class="font-semibold text-slate-950 transition-all"></p>
+
+          </div>
+
+          <label for="selectState" class="font-semibold text-sm text-sky-950 mb-[-8px]">Estado</label>
+
+          <select id="selectState" class="bg-sky-50 p-2 rounded-md ring-1 ring-sky-200 font-medium text-sky-950">
+          </select>
+
+          <button id="generateCPFButton" class="flex justify-between bg-sky-500 font-semibold p-3 rounded-md text-sky-950 w-40 cursor-pointer transition-all hover:bg-sky-400 hover:scale-102"><span>Gerar</span> <i class="ri-arrow-right-s-line"></i></button>
+
+        </div>
+        <div class="p-3 bg-slate-200 shadow rounded-lg p-6 flex flex-col gap-4">
+            <h2 class="font-semibold text-2xl text-sky-950">Validador de CPF</h2>
+
+            <form id="validateCPFForm" class="flex flex-col gap-3">
+                <div>
+                    <label for="cpfInput" class="font-semibold text-sm text-sky-950">CPF</label>
+                    <div class="bg-white p-3 rounded-md ring-sky-200 ring-1">
+                        <input 
+                        id="cpfInput"
+                        class="outline-none font-medium"
+                        type="text"
+                        placeholder="Digite o CPF aqui...">
+                    </div>
+                </div>
+
+                <p id="isCPFValidResponseField" class="font-semibold text-sm hidden">Válido</p>
+
+                <button id="verifyCPFButton" class="flex justify-between bg-slate-500 font-semibold p-3 rounded-md text-slate-50 w-40 cursor-pointer transition-all hover:bg-slate-400 hover:scale-102"><span>Verificar</span> <i class="ri-arrow-right-s-line"></i></button>
+            </form>
+        </div>
+        </div>
+      </div>
+
+      <div
+        class="p-8 bg-white shadow w-100 rounded-lg flex flex-col gap-3 text-sm font-medium text-sky-950 max-w-80 sm:max-w-full"
+      >
+        <div
+          class="bg-sky-100 p-3 ring-sky-200 ring-1 rounded-md flex items-center justify-center gap-2 shadow"
+        >
+          <i class="ri-error-warning-line text-3xl"></i>
+          <p class="font-semibold text-xl text-sky-950">Aviso Importante</p>
+        </div>
+        <h2 class="font-semibold text-xl text-sky-950">
+          Uso Exclusivo para Fins Educacionais
+        </h2>
+        <p>
+          Este site foi desenvolvido exclusivamente para fins educacionais,
+          acadêmicos e de testes.
+        </p>
+        <p>
+          O gerador de CPF não produz documentos válidos, não substitui
+          registros oficiais e não deve ser utilizado para qualquer finalidade
+          ilegal, fraudulenta ou que viole normas e regulamentos vigentes.
+        </p>
+        <p>
+          Os dados gerados têm como objetivo auxiliar estudantes,
+          desenvolvedores e equipes de QA em ambientes de estudo, simulação e
+          validação de sistemas que dependem da estrutura do CPF.
+        </p>
+        <p>Ao utilizar este sistema, você declara estar ciente de que:</p>
+        <ul class="ml-8 list-disc">
+          <li>O uso é apenas para testes;</li>
+          <li>Não se trata de um documento real;</li>
+          <li>
+            Qualquer uso indevido é de responsabilidade exclusiva do usuário.
+          </li>
+        </ul>
+      </div>
+    </main>
+
+    <footer class="h-15 flex items-center justify-center pb-6">
+      <p class="font-semibold text-sky-950">
+        Desenvolvido por
+        <a
+          class="hover:underline"
+          href="https://github.com/lucaslehm"
+          rel="external"
+          target="_blank"
+          >Lucas Lehm</a
+        >
+      </p>
+    </footer>
+    <script type="module" src="assets/js/main.js"></script>
+  </body>
+</html>
